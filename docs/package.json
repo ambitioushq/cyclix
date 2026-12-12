@@ -8,11 +8,11 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.42.8",
-    "astro": "^7.4.4",
-    "starlight-links-validator": "^0.27.0"
+    "@astrojs/starlight": "^0.43.2",
+    "astro": "^7.4.13",
+    "starlight-links-validator": "^0.27.1"
   },
   "devDependencies": {
-    "wrangler": "^4.156.0"
+    "wrangler": "^4.169.0"
   }
 }
