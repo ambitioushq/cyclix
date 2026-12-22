@@ -31,13 +31,13 @@ timeout_minutes = 20
 pass_env = []
 
 [agent.plan]
-model = "claude-sonnet-5-5"
+model = "claude-sonnet-5-6"
 max_turns = 30
 max_budget_usd = 2.0
 tools = ["Read", "Grep", "Glob"]
 
 [agent.build]
-model = "claude-sonnet-5-5"
+model = "claude-sonnet-5-6"
 max_turns = 100
 max_budget_usd = 5.0
 tools = ["Read", "Grep", "Glob", "Edit", "Write",
